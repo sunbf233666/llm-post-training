@@ -1,0 +1,44 @@
+# Local credentials and environments
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+
+# Weights, datasets and run artifacts
+models/
+data/
+datasets/
+checkpoints/
+checkpoint-*/
+outputs/
+runs/
+wandb/
+logs/
+.cache/
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.log
+
+# Local manuscripts and reference copies
+private/
+*.doc
+*.docx
+*.pdf
+*.zip
+*.aux
+*.synctex.gz
+.DS_Store
+Thumbs.db
